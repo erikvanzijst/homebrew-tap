@@ -8,9 +8,9 @@ class Freepod < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/erikvanzijst/homebrew-tap/releases/download/freepod-0.29.3"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "6358c418c9623c2d2ac926a3cb856a471ee337b7b5eec792dcfcf6120185bf25"
-    sha256 cellar: :any,                 x86_64_linux: "9f3ed46eef2bfd8439b4f9d460f52b0e5d12320f27999736a08fe4b1943978c4"
+    root_url "https://github.com/erikvanzijst/homebrew-tap/releases/download/freepod-0.30.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "3a1d5de9be6f3234710f1c3baa40062f1f51f15a3db7f9628dd7a0ad4a577402"
+    sha256 cellar: :any,                 x86_64_linux: "cf2f391c165052219e46d058bf5678a5266fe48bb3e9979108fbd60f0064c7d9"
   end
 
   depends_on "python@3.14"
