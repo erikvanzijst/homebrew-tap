@@ -3,8 +3,8 @@ class Freepod < Formula
 
   desc "Take a local project directory to a running deployment on freepod.eu"
   homepage "https://pypi.org/project/freepod/"
-  url "https://files.pythonhosted.org/packages/40/bd/2171b70869068343d46aa7fbce918a9a64ac107e5c5c3b1ffe6a865c7472/freepod-0.31.1.tar.gz"
-  sha256 "6d18807047dd954113aecfb37174ef158af92ec9b23bb26d5f670a0639ea20e6"
+  url "https://files.pythonhosted.org/packages/4b/ce/05ac438fb2787572ea0c235ac78d5646b5a94e78d8107838787280045280/freepod-0.32.0.tar.gz"
+  sha256 "77d68692e8256a545e99bd4791ab1b55c084e5ec325bb3414d010f4b530ae533"
   license "MIT"
 
   bottle do
