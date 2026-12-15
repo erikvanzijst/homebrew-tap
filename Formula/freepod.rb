@@ -3,8 +3,8 @@ class Freepod < Formula
 
   desc "Take a local project directory to a running deployment on freepod.eu"
   homepage "https://pypi.org/project/freepod/"
-  url "https://files.pythonhosted.org/packages/4b/ce/05ac438fb2787572ea0c235ac78d5646b5a94e78d8107838787280045280/freepod-0.32.0.tar.gz"
-  sha256 "77d68692e8256a545e99bd4791ab1b55c084e5ec325bb3414d010f4b530ae533"
+  url "https://files.pythonhosted.org/packages/57/53/c7f225adb2fdcff7af93c76e945eeb15255f851a27dc372e4d0615979d32/freepod-0.32.1.tar.gz"
+  sha256 "23236d7e1462612e3bbbab423e636ff2896d58f55c1de68993e2d9e674224ef1"
   license "MIT"
 
   bottle do
@@ -46,8 +46,8 @@ class Freepod < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "pathspec" do
