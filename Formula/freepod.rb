@@ -3,8 +3,8 @@ class Freepod < Formula
 
   desc "Take a local project directory to a running deployment on freepod.eu"
   homepage "https://pypi.org/project/freepod/"
-  url "https://files.pythonhosted.org/packages/57/53/c7f225adb2fdcff7af93c76e945eeb15255f851a27dc372e4d0615979d32/freepod-0.32.1.tar.gz"
-  sha256 "23236d7e1462612e3bbbab423e636ff2896d58f55c1de68993e2d9e674224ef1"
+  url "https://files.pythonhosted.org/packages/91/c2/20c64ad10c0048d8fbd6d0143b88415a80086aaaf4d8c2cb3e2653c3a4ff/freepod-0.33.0.tar.gz"
+  sha256 "d220906b09eb9d5591fc874791c2b566ee3261e6d91dc94acabee8680bf05e36"
   license "MIT"
 
   bottle do
@@ -16,8 +16,8 @@ class Freepod < Formula
   depends_on "python@3.14"
 
   resource "anyio" do
-    url "https://files.pythonhosted.org/packages/a1/98/7e457a3b014976887a050561955c0b76e1e7e2d6e27b78ecef2ef80518f2/anyio-4.16.0.tar.gz"
-    sha256 "59bb03251907983d1603d27c3087ddb1e93299ea2163adcdba37899a4fb12ffb"
+    url "https://files.pythonhosted.org/packages/ce/19/fa55962e25ecd5e897310590262162001f34e4e3b2f411864d1da59e66e1/anyio-4.17.0.tar.gz"
+    sha256 "2515199c94f945303809de7ec0437b677bee5d6e3900542e3b2d3c437aa39a87"
   end
 
   resource "certifi" do
