@@ -3,8 +3,8 @@ class Freepod < Formula
 
   desc "Take a local project directory to a running deployment on freepod.eu"
   homepage "https://pypi.org/project/freepod/"
-  url "https://files.pythonhosted.org/packages/91/c2/20c64ad10c0048d8fbd6d0143b88415a80086aaaf4d8c2cb3e2653c3a4ff/freepod-0.33.0.tar.gz"
-  sha256 "d220906b09eb9d5591fc874791c2b566ee3261e6d91dc94acabee8680bf05e36"
+  url "https://files.pythonhosted.org/packages/e9/dc/ed185becfda3ad0a74f51d4be7076dfc8d76c4afc4588c27183b76fd3c07/freepod-0.33.1.tar.gz"
+  sha256 "68447356ad71c65cfd4d2ac9dfcd40b3bdb83a173980e51ef34198a4556e4041"
   license "MIT"
 
   bottle do
@@ -66,8 +66,8 @@ class Freepod < Formula
   end
 
   resource "wcwidth" do
-    url "https://files.pythonhosted.org/packages/26/a7/47de4acf6d05145685a9c8ac9de666af935a1cf491197e8add76d4c4f21d/wcwidth-0.9.6.tar.gz"
-    sha256 "17ed780897b9dcc95eb71324425b2bc0500a6f4d4f2461db6ac4fd212daa3f3c"
+    url "https://files.pythonhosted.org/packages/43/a6/114e50f93bd51e33ab779669147a48df337a1f3e7baf03a4e20000a5ce36/wcwidth-0.9.7.tar.gz"
+    sha256 "162be8bf3bde0e5400e0bac6de3ae27a2b817d9fe6c64f31586b1c6a3cf7d17a"
   end
 
   def install
